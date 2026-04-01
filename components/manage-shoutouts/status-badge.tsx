@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Badge, Card, CardHeader, CardContent } from "@aes/ui";
+import { Badge, Card, CardContent, CardHeader } from "@aes/ui";
 
 /**
  * Props for the StatusBadge component.
